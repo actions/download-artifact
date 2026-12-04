@@ -1,2 +1,12 @@
 * text=auto eol=lf
 .licenses/** -diff linguist-generated=true
+
+# Exclude everything from archives, then re-include what the action needs
+*             export-ignore
+LICENSE       -export-ignore
+README.md     -export-ignore
+action.yml    -export-ignore
+.licenses     -export-ignore
+.licenses/**  -export-ignore
+dist          -export-ignore
+dist/**       -export-ignore
