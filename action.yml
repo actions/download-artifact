@@ -49,5 +49,5 @@ outputs:
   download-path:
     description: 'Path of artifact download'
 runs:
-  using: 'node24'
+  using: 'node26'
   main: 'dist/index.js'
