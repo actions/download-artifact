@@ -1,6 +1,8 @@
-# `@actions/download-artifact`
+# `@mbianchidev/download-artifact`
 
-Download [Actions Artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) from your Workflow Runs. Internally powered by the [@actions/artifact](https://github.com/actions/toolkit/tree/main/packages/artifact) package.
+Not an official release, not endorsed by GitHub, but I can't wait months for [my PR](https://github.com/actions/download-artifact/pull/490) to get merged.
+
+Download [Actions Artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) from your Workflow Runs without warnings. Internally powered by the [@actions/artifact](https://github.com/actions/toolkit/tree/main/packages/artifact) package.
 
 See also [upload-artifact](https://github.com/actions/upload-artifact).
 
