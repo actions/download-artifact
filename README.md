@@ -191,7 +191,12 @@ When downloading multiple artifacts by ID, each artifact will be extracted into 
 
 ### Download All Artifacts
 
-If the `name` input parameter is not provided, all artifacts will be downloaded. To differentiate between downloaded artifacts, by default a directory denoted by the artifacts name will be created for each individual artifact. This behavior can be changed with the `merge-multiple` input parameter.
+Omit `name`, `artifact-ids`, and `pattern` to download all artifacts from the selected workflow run.
+
+The destination depends on how many artifacts match, including when you use `pattern`:
+
+- **One match**: The action extracts the files directly into `path`.
+- **Multiple matches**: The action creates a subdirectory under `path` for each artifact, named after the artifact. Set `merge-multiple: true` to extract all files directly into `path` instead.
 
 Example, if there are two artifacts `Artifact-A` and `Artifact-B`, and the directory is `etc/usr/artifacts/`, the directory structure will look like this:
 
